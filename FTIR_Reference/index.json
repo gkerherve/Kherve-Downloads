@@ -1,0 +1,3886 @@
+{
+ "name": "KherveFitting FTIR reference library (public domain)",
+ "version": 1,
+ "note": "US-government / public-domain IR spectra (USGS, EPA). Ordinates are normalised library-reference absorbance.",
+ "spectra": [
+  {
+   "name": "(E)-3-Heptene, 2,2-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/E_-3-Heptene_2_2-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "(E)-3-Octene",
+   "library": "EPA Vapor Phase",
+   "file": "epa/E_-3-Octene.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "(E)-5-Decene",
+   "library": "EPA Vapor Phase",
+   "file": "epa/E_-5-Decene.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1'-Acetonaphthone",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_-Acetonaphthone.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1(2H)-Naphthalenone, 3,4-dihydro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_2H_-Naphthalenone_3_4-dihydro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,3-Butanediamine, N,N,N',N'-tetramethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_3-Butanediamine_N_N_N_N_-tetramethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,3-Cyclooctadiene",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_3-Cyclooctadiene.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,3-Dioxane, 4-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_3-Dioxane_4-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,3-Propanediamine, N-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_3-Propanediamine_N-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,3-Propanediol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_3-Propanediol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,4-Butanediol, diacetate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_4-Butanediol_diacetate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,4-Cyclohexadiene, 1-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_4-Cyclohexadiene_1-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1,4-Dioxane",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1_4-Dioxane.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Butanol, 3-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Butanol_3-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Decanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Decanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Dodecanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Dodecanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Heptanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Heptanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Hexanol, 2-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Hexanol_2-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Hexene, 2,3-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Hexene_2_3-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Hexyn-3-ol, 3,5-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Hexyn-3-ol_3_5-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Naphthylamine, N,N-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Naphthylamine_N_N-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Pentanol, 2-ethyl-4-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Pentanol_2-ethyl-4-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Pentanol, 2-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Pentanol_2-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Pentanol, 2-methyl-2-propyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Pentanol_2-methyl-2-propyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Penten-3-ol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Penten-3-ol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Pentene, 2,4,4-trimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Pentene_2_4_4-trimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Pentene, 4-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Pentene_4-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Propanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Propanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Propanol, 3,3-diphenyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Propanol_3_3-diphenyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Propanol, 3-phenyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Propanol_3-phenyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1-Tetradecene",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1-Tetradecene.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1R DVO2",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1R_DVO2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1Y&1VO1Y",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1Y_1VO1Y.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1Y&UVO2N1&1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1Y_UVO2N1_1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1YR&U1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1YR_U1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "1YU3YU2OV1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/1YU3YU2OV1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2,3-Xylidine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2_3-Xylidine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2,4-Pentanediol, 2-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2_4-Pentanediol_2-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2,4-Xylenol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2_4-Xylenol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Buten-1-ol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Buten-1-ol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Hexanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Hexanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Naphthol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Naphthol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Naphthol, 6-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Naphthol_6-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Norbornanemethanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Norbornanemethanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Propanol, 1,3-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Propanol_1_3-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2-Tridecanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2-Tridecanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2M2U2M2 -T",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2M2U2M2_-T.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2OVO2",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2OVO2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "2OVYEY",
+   "library": "EPA Vapor Phase",
+   "file": "epa/2OVYEY.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3,4-Xylidine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3_4-Xylidine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3,5-Xylidine, a,a,a,a',a',a'-hexafluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3_5-Xylidine_a_a_a_a_a_a_-hexafluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Dodecanone",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Dodecanone.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Hepten-2-one, 5-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Hepten-2-one_5-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Heptene, 2,6-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Heptene_2_6-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Hexanol, 3,4-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Hexanol_3_4-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Octanol, 3,7-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Octanol_3_7-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Octanol, 6-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Octanol_6-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3-Pyridinemethanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3-Pyridinemethanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3VO1R",
+   "library": "EPA Vapor Phase",
+   "file": "epa/3VO1R.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "4-Heptanone, 2,6-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/4-Heptanone_2_6-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "4-Penten-1-ol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/4-Penten-1-ol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "4-Pentenoic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/4-Pentenoic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "5-Nonanone, 2,8-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/5-Nonanone_2_8-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "8OVR BVO8",
+   "library": "EPA Vapor Phase",
+   "file": "epa/8OVR_BVO8.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "9-Decen-1-ol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/9-Decen-1-ol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "a-Chlorohydrin",
+   "library": "EPA Vapor Phase",
+   "file": "epa/a-Chlorohydrin.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetaldehyde, dichloro-, diethyl acetal",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetaldehyde_dichloro-_diethyl_acetal.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetamide, N-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetamide_N-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, bromo-, benzyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_bromo-_benzyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, cyclohexyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_cyclohexyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, heptyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_heptyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, isopentyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_isopentyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, nonyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_nonyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, phenethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_phenethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, trifluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_trifluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetic acid, trifluoro-, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetic_acid_trifluoro-_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acetophenone, 3'-hydroxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acetophenone_3_-hydroxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acrylic acid, allyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acrylic_acid_allyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Acrylic acid, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Acrylic_acid_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Adipic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Adipic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Adipic acid, dipropyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Adipic_acid_dipropyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, 2,3,5,6-tetrachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_2_3_5_6-tetrachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, 2,5-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_2_5-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, 2-(methylthio)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_2-_methylthio_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, 3-iodo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_3-iodo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, 4-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_4-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, 4-t-butyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_4-t-butyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, N,N-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_N_N-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Aniline, N-isopropyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Aniline_N-isopropyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anisole, 2,4,6-trichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anisole_2_4_6-trichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anisole, 2,6-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anisole_2_6-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anisole, 3,5-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anisole_3_5-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anisole, 4-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anisole_4-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anisole, 4-phenoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anisole_4-phenoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anisyl alcohol, acetate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anisyl_alcohol_acetate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anthranilic acid, 5-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anthranilic_acid_5-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Anthranilic acid, N-methyl-, methyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Anthranilic_acid_N-methyl-_methyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Azelaic acid, dimethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Azelaic_acid_dimethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Azobenzene, 2,2'-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Azobenzene_2_2_-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzaldehyde, 3-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzaldehyde_3-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzaldehyde, 4-hydroxy-3,5-dimethoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzaldehyde_4-hydroxy-3_5-dimethoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzaldehyde, 4-hydroxy-3-methoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzaldehyde_4-hydroxy-3-methoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, (1-bromoethyl)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1-bromoethyl_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, (2-bromoethyl)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_2-bromoethyl_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, (2-methylpropenyl)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_2-methylpropenyl_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1,2,4,5-tetramethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1_2_4_5-tetramethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1,2,4-trimethoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1_2_4-trimethoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1,2-dihydroxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1_2-dihydroxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1,2-dimethyl-4-isopropyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1_2-dimethyl-4-isopropyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1,3,5-trichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1_3_5-trichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1,4-diisopropyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1_4-diisopropyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1-bromo-2-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1-bromo-2-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1-bromo-2-fluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1-bromo-2-fluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1-chloro-3-nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1-chloro-3-nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1-ethoxy-4-nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1-ethoxy-4-nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 1-nitro-2,3,5,6-tetrachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_1-nitro-2_3_5_6-tetrachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, 4-bromo-1-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_4-bromo-1-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzene, sec-butyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzene_sec-butyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzenethiol, pentafluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzenethiol_pentafluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzoic acid, 3-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzoic_acid_3-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzoic acid, benzyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzoic_acid_benzyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzoic acid, butyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzoic_acid_butyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzoic acid, propyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzoic_acid_propyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzonitrile, 3-hydroxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzonitrile_3-hydroxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzophenone, 2,3'-difluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzophenone_2_3_-difluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzothiazole, 2-(methylthio)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzothiazole_2-_methylthio_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzoyl chloride, 2,4-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzoyl_chloride_2_4-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzyl alcohol, 2-chloro-a-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzyl_alcohol_2-chloro-a-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzyl alcohol, 4-chloro-a-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzyl_alcohol_4-chloro-a-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzyl mercaptan",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzyl_mercaptan.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzylamine, 4-fluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzylamine_4-fluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Benzylamine, a-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Benzylamine_a-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Bicyclo[4.1.0]heptane, 7-oxa-3-vinyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Bicyclo_4.1.0_heptane_7-oxa-3-vinyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Biphenyl, 2-phenoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Biphenyl_2-phenoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Biphenyl, 3,3'-difluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Biphenyl_3_3_-difluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Biphenyl, 3-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Biphenyl_3-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Bromoform",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Bromoform.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Butane, 1,2,3,4-tetrabromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Butane_1_2_3_4-tetrabromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Butyl ether",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Butyl_ether.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Butylamine, 1,1,3,3-tetramethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Butylamine_1_1_3_3-tetramethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Butyraldehyde phenylhydrazone",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Butyraldehyde_phenylhydrazone.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Butyric acid, cyclohexyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Butyric_acid_cyclohexyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Butyrophenone, 4-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Butyrophenone_4-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Caffeine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Caffeine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Caproaldehyde, 2-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Caproaldehyde_2-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Caprylic acid, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Caprylic_acid_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Carbazole",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Carbazole.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Chloroformic acid, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Chloroformic_acid_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Chloroformic acid, isobutyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Chloroformic_acid_isobutyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Chloropicrin",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Chloropicrin.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Citric acid, tributyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Citric_acid_tributyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cycloheptanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cycloheptanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexane, 1,4-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexane_1_4-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexane, 1,4-epoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexane_1_4-epoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexane, bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexane_bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexane, d-1,2,3,4,5,6-hexachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexane_d-1_2_3_4_5_6-hexachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexane, nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexane_nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanecarboxylic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanecarboxylic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanepropanol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanepropanol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanethiol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanethiol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanol, 2,5-dimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanol_2_5-dimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanol, 2-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanol_2-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanol, 4-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanol_4-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanol, trans-2-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanol_trans-2-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanone, 2-butyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanone_2-butyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclohexanone, 4-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclohexanone_4-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cyclopentene, octachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Cyclopentene_octachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Decane",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Decane.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Dibenzothiophene",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Dibenzothiophene.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Dibutylamine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Dibutylamine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Dibutyltin diacetate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Dibutyltin_diacetate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Diisoproprylamine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Diisoproprylamine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Dioctylamine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Dioctylamine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Eicosane",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Eicosane.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "ER BE DE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/ER_BE_DE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "ER CE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/ER_CE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "ER DR",
+   "library": "EPA Vapor Phase",
+   "file": "epa/ER_DR.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethane, 1,1,2-tribromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethane_1_1_2-tribromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethane, 1,1-dichloro-1,2-dibromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethane_1_1-dichloro-1_2-dibromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethanol, 2,2'-(butylimino)di-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethanol_2_2_-_butylimino_di-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethanol, 2-(diethylamino)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethanol_2-_diethylamino_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethanol, 2-(hexyloxy)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethanol_2-_hexyloxy_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethanol, 2-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethanol_2-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethanol, 2-methoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethanol_2-methoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ether, 2-bromoethyl ethyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ether_2-bromoethyl_ethyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ether, 2-nitrophenyl phenyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ether_2-nitrophenyl_phenyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ether, 4-nitrophenyl phenyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ether_4-nitrophenyl_phenyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ether, bis(chloromethyl)",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ether_bis_chloromethyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ether, dihexyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ether_dihexyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ether, t-butyl methyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ether_t-butyl_methyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethyl alcohol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethyl_alcohol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethyl disulfide",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethyl_disulfide.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethylene glycol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethylene_glycol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ethylene, tetrachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ethylene_tetrachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Formamide",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Formamide.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Formic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Formic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Formic acid, propyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Formic_acid_propyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "FR DE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/FR_DE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Fumaric acid, diallyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Fumaric_acid_diallyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Fumaric acid, dibutyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Fumaric_acid_dibutyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Furan, tetrahydro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Furan_tetrahydro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "G1YG&1U1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/G1YG_1U1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "G1YU1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/G1YU1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Glycerin",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Glycerin.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Glycidic acid, 3-phenyl-, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Glycidic_acid_3-phenyl-_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Glycolic acid, butyl ester, ester with butyl phthalate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Glycolic_acid_butyl_ester_ester_with_butyl_phthalate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "GR BO1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/GR_BO1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Guaiacol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Guaiacol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "GYGU1G",
+   "library": "EPA Vapor Phase",
+   "file": "epa/GYGU1G.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "GYU2G",
+   "library": "EPA Vapor Phase",
+   "file": "epa/GYU2G.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hendecanoic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hendecanoic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hendecanoic acid, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hendecanoic_acid_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hendecanoic acid, methyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hendecanoic_acid_methyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Heptadecane",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Heptadecane.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Heptanoic acid, 3-ethyl-3-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Heptanoic_acid_3-ethyl-3-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hexadecanoic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hexadecanoic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hexane, 2,2,4-trimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hexane_2_2_4-trimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hexanoic acid, 3,5,5-trimethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hexanoic_acid_3_5_5-trimethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hydrocinnamonitrile, 4-chloro-b-ethyl-b-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hydrocinnamonitrile_4-chloro-b-ethyl-b-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hydroquinone, methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Hydroquinone_methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Indole, 2-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Indole_2-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isoborneol",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isoborneol.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isoborneol, acetate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isoborneol_acetate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isobutyric acid, butyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isobutyric_acid_butyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isocyanic acid, butyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isocyanic_acid_butyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isocyanic acid, phenyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isocyanic_acid_phenyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isophthalic acid, diallyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isophthalic_acid_diallyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isophthalic acid, dimethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isophthalic_acid_dimethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Isoquinoline",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Isoquinoline.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ketone, dicyclohexyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Ketone_dicyclohexyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L5TJ A",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L5TJ_A.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L66J CO2",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L66J_CO2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6J A1Y",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6J_A1Y.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ A C -C",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_A_C_-C.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ A2Q",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_A2Q.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ A4",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_A4.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ A5",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_A5.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ AOV 2 BR",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_AOV_2_BR.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ AQ BG -T",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_AQ_BG_-T.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6TJ AZ",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6TJ_AZ.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "L6Y CUTJ AY D",
+   "library": "EPA Vapor Phase",
+   "file": "epa/L6Y_CUTJ_AY_D.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "m-Cresol, 6-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/m-Cresol_6-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "m-Cresol, 6-nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/m-Cresol_6-nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Malonic acid, allyl-, diethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Malonic_acid_allyl-_diethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Malonic acid, dibutyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Malonic_acid_dibutyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Malonic acid, ethylphenyl-, diethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Malonic_acid_ethylphenyl-_diethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Mandelic acid, isopentyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Mandelic_acid_isopentyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methacrylic acid, benzyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methacrylic_acid_benzyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methacrylonitrile",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methacrylonitrile.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methane, chloro(4-chlorophenyl)phenyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methane_chloro_4-chlorophenyl_phenyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methyl diphenyl phosphate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methyl_diphenyl_phosphate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methyl phosphorothioate",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methyl_phosphorothioate.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methyl sulfone",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methyl_sulfone.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Methyl sulfoxide",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Methyl_sulfoxide.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Naphthalene, 1-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Naphthalene_1-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Naphthalene, 1-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Naphthalene_1-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Napthalene, 2,7-dimethoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Napthalene_2_7-dimethoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "NCR BF EF",
+   "library": "EPA Vapor Phase",
+   "file": "epa/NCR_BF_EF.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Nonane, 1,9-diiodo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Nonane_1_9-diiodo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Nonane, 2-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Nonane_2-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Nonanoic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Nonanoic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Nonanoic acid, 4-hydroxy-, g-lactone",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Nonanoic_acid_4-hydroxy-_g-lactone.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "o-Cresol, 4-t-butyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/o-Cresol_4-t-butyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "o-Toluidine, a,a,a-trifluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/o-Toluidine_a_a_a-trifluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "o-Xylene",
+   "library": "EPA Vapor Phase",
+   "file": "epa/o-Xylene.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "o-Xylene, 3-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/o-Xylene_3-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Octanoic acid, methyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Octanoic_acid_methyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Oxalic acid, diethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Oxalic_acid_diethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "p-Anisidine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/p-Anisidine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "p-Cresol, 2,6-di-t-butyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/p-Cresol_2_6-di-t-butyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "p-Cresol, 3-nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/p-Cresol_3-nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "p-Cresol, a-phenyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/p-Cresol_a-phenyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "p-Toluidine, 3-nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/p-Toluidine_3-nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Palmitic acid, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Palmitic_acid_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Paraldehyde",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Paraldehyde.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pentadecane",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pentadecane.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pentadecanoic acid, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pentadecanoic_acid_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pentane, 1,5-dibromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pentane_1_5-dibromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pentane, 1,5-dichloro-3-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pentane_1_5-dichloro-3-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pentane, 3-ethyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pentane_3-ethyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 2,3,4,6-tetrachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_2_3_4_6-tetrachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 2,6-diisopropyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_2_6-diisopropyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 2-chloro-5-methoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_2-chloro-5-methoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 2-methoxy-4-propyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_2-methoxy-4-propyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 2-sec-butyl-4,6-dinitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_2-sec-butyl-4_6-dinitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 3,4,5-trichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_3_4_5-trichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 3,5-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_3_5-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 3-methoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_3-methoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 3-phenyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_3-phenyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 3-t-butyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_3-t-butyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 4-amino-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_4-amino-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 4-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_4-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenol, 4-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenol_4-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenothiazine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenothiazine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenylacetaldehyde dimethyl acetal",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenylacetaldehyde_dimethyl_acetal.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenylacetic acid, butyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenylacetic_acid_butyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenylacetic acid, cinnamyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenylacetic_acid_cinnamyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenylacetic acid, m-tolyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenylacetic_acid_m-tolyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phenylacetic acid, octyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phenylacetic_acid_octyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phosphonic acid, (cyanomethyl)-, diethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phosphonic_acid_cyanomethyl_-_diethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phosphonic acid, vinyl-, diethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phosphonic_acid_vinyl-_diethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phosphorothioic acid, O,O-dimethyl O-(4-nitro-m-tolyl) ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phosphorothioic_acid_O_O-dimethyl_O-_4-nitro-m-tolyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phthalic acid, bis(2-ethoxyethyl) ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phthalic_acid_bis_2-ethoxyethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phthalic acid, dimethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phthalic_acid_dimethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Phthalic acid, dipropyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Phthalic_acid_dipropyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pivalic acid",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pivalic_acid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propanal (liquid)",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propanal_liquid.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 1,2,3-tribromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_1_2_3-tribromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 1,2,3-trichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_1_2_3-trichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 1,2-dichloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_1_2-dichloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 1,2-epoxy-3-isopropoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_1_2-epoxy-3-isopropoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 1,2-epoxy-3-phenoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_1_2-epoxy-3-phenoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 1-bromo-3-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_1-bromo-3-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propane, 2-methyl-2-nitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propane_2-methyl-2-nitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propene, 1,2,3,3-tetrachloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propene_1_2_3_3-tetrachloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionic acid, 2,3-dibromo-, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionic_acid_2_3-dibromo-_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionic acid, 2-(4-chlorophenoxy)-2-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionic_acid_2-_4-chlorophenoxy_-2-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionic acid, 2-bromo-, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionic_acid_2-bromo-_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionic acid, 3-ethoxy-, ethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionic_acid_3-ethoxy-_ethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionic acid, a-(4-chloro-o-tolyloxy)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionic_acid_a-_4-chloro-o-tolyloxy_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionic acid, phenethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionic_acid_phenethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Propionitrile, 3-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Propionitrile_3-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyrazine, methoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyrazine_methoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyrazole, 1-phenyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyrazole_1-phenyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyridine, 2,6-dimethoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyridine_2_6-dimethoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyridine, 2-methoxy-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyridine_2-methoxy-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyridine, 2-pentyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyridine_2-pentyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyridine, 3-acetyl",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyridine_3-acetyl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyridine, 3-ethyl-4-methyl-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyridine_3-ethyl-4-methyl-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Pyridine, pentafluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Pyridine_pentafluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Q2OVYU1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Q2OVYU1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Q2UY&3UY -T",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Q2UY_3UY_-T.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QIXFFXFFF",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QIXFFXFFF.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QR BE D",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QR_BE_D.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QR BE FE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QR_BE_FE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QR BG DG EG",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QR_BG_DG_EG.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QR DOR",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QR_DOR.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QVR BI",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QVR_BI.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QVR CO1 DO1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QVR_CO1_DO1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QXVO1&1VO1&1VO1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QXVO1_1VO1_1VO1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "QY1O1YO1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/QY1O1YO1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "s-Triazine, 2,4,6-tris(allyloxy)-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/s-Triazine_2_4_6-tris_allyloxy_-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Salicylic acid, 5-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Salicylic_acid_5-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "SCN2U1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/SCN2U1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Styrene, 4-chloro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Styrene_4-chloro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Succinic acid, acetyl-, diethyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Succinic_acid_acetyl-_diethyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "T5OVJ",
+   "library": "EPA Vapor Phase",
+   "file": "epa/T5OVJ.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "T66 BNJ HE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/T66_BNJ_HE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Tartaric acid, dibutyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Tartaric_acid_dibutyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Thiopyran, tetrahydro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Thiopyran_tetrahydro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 2,3,4,5,6-pentafluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_2_3_4_5_6-pentafluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 2-chloro-a,a,a-trifluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_2-chloro-a_a_a-trifluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 2-iodo-a,a,a-trifluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_2-iodo-a_a_a-trifluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 3,4-dinitro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_3_4-dinitro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 3-chloro-a,a,a-trifluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_3-chloro-a_a_a-trifluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 3-chloro-a,a-dibromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_3-chloro-a_a-dibromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, 5-chloro-2-nitro-a,a,a-trifluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_5-chloro-2-nitro-a_a_a-trifluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Toluene, a-chloro-3-fluoro-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Toluene_a-chloro-3-fluoro-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Tributylamine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Tributylamine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Triethylenetetramine",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Triethylenetetramine.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Undecane, 1-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Undecane_1-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Undecane, 2-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Undecane_2-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Valeric acid, 2-bromo-",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Valeric_acid_2-bromo-.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Vanillic acid, methyl ester",
+   "library": "EPA Vapor Phase",
+   "file": "epa/Vanillic_acid_methyl_ester.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "VHR BO1 CO1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/VHR_BO1_CO1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "VHR DE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/VHR_DE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "VHYEU1R",
+   "library": "EPA Vapor Phase",
+   "file": "epa/VHYEU1R.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "WNR DG BO2 EO2",
+   "library": "EPA Vapor Phase",
+   "file": "epa/WNR_DG_BO2_EO2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "ZR BE DE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/ZR_BE_DE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "ZR BE DE FE",
+   "library": "EPA Vapor Phase",
+   "file": "epa/ZR_BE_DE_FE.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "ZR BO1",
+   "library": "EPA Vapor Phase",
+   "file": "epa/ZR_BO1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "!Methuen Township, Ontario, Cana",
+   "library": "USGS Minerals",
+   "file": "usgs/Methuen_Township_Ontario_Cana.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "3Volkesfeld bei Kempenick, Eifel",
+   "library": "USGS Minerals",
+   "file": "usgs/3Volkesfeld_bei_Kempenick_Eifel.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Alunite",
+   "library": "USGS Minerals",
+   "file": "usgs/Alunite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Alunite; Potassuim alunite, synthetic",
+   "library": "USGS Minerals",
+   "file": "usgs/Alunite_Potassuim_alunite_synthetic.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Antigorite",
+   "library": "USGS Minerals",
+   "file": "usgs/Antigorite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Augite",
+   "library": "USGS Minerals",
+   "file": "usgs/Augite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Augite",
+   "library": "USGS Minerals",
+   "file": "usgs/Augite_2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Ballarat, CA",
+   "library": "USGS Minerals",
+   "file": "usgs/Ballarat_CA.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Beryl",
+   "library": "USGS Minerals",
+   "file": "usgs/Beryl.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Beryl",
+   "library": "USGS Minerals",
+   "file": "usgs/Beryl_2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Brenham, KS",
+   "library": "USGS Minerals",
+   "file": "usgs/Brenham_KS.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Burgess, Ontario, Canada",
+   "library": "USGS Minerals",
+   "file": "usgs/Burgess_Ontario_Canada.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Bustamite",
+   "library": "USGS Minerals",
+   "file": "usgs/Bustamite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Calcite",
+   "library": "USGS Minerals",
+   "file": "usgs/Calcite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Chavira mine, Kamargo (near), Chihuahau, Mexico",
+   "library": "USGS Minerals",
+   "file": "usgs/Chavira_mine_Kamargo_near_Chihuahau_Mexico.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Clinochlore",
+   "library": "USGS Minerals",
+   "file": "usgs/Clinochlore.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Clinochlore",
+   "library": "USGS Minerals",
+   "file": "usgs/Clinochlore_2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "CMS IMT-1",
+   "library": "USGS Minerals",
+   "file": "usgs/CMS_IMT-1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "CMS KGA-1",
+   "library": "USGS Minerals",
+   "file": "usgs/CMS_KGA-1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "CMS KGA-2",
+   "library": "USGS Minerals",
+   "file": "usgs/CMS_KGA-2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "CMS SAZ-1",
+   "library": "USGS Minerals",
+   "file": "usgs/CMS_SAZ-1.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "CMS SCa-2",
+   "library": "USGS Minerals",
+   "file": "usgs/CMS_SCa-2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Cordierite",
+   "library": "USGS Minerals",
+   "file": "usgs/Cordierite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Diopside",
+   "library": "USGS Minerals",
+   "file": "usgs/Diopside.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Diopside",
+   "library": "USGS Minerals",
+   "file": "usgs/Diopside_2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Enstatite",
+   "library": "USGS Minerals",
+   "file": "usgs/Enstatite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Epidote",
+   "library": "USGS Minerals",
+   "file": "usgs/Epidote.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Feiser Mine, Ruby Mountains, Montana",
+   "library": "USGS Minerals",
+   "file": "usgs/Feiser_Mine_Ruby_Mountains_Montana.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Grant Co., Washington",
+   "library": "USGS Minerals",
+   "file": "usgs/Grant_Co._Washington.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Harris farm mine, near Oliver, Goochland Co., VA",
+   "library": "USGS Minerals",
+   "file": "usgs/Harris_farm_mine_near_Oliver_Goochland_Co._VA.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Higasinuiro-gun, Taiji, Wakayama, Japan",
+   "library": "USGS Minerals",
+   "file": "usgs/Higasinuiro-gun_Taiji_Wakayama_Japan.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Holen Hagen, Germany",
+   "library": "USGS Minerals",
+   "file": "usgs/Holen_Hagen_Germany.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hunt & Salisbury #31, Wards 48-W-1310",
+   "library": "USGS Minerals",
+   "file": "usgs/Hunt_Salisbury_31_Wards_48-W-1310.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hunt & Salisbury 177B",
+   "library": "USGS Minerals",
+   "file": "usgs/Hunt_Salisbury_177B.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hunt & Salisbury 26B",
+   "library": "USGS Minerals",
+   "file": "usgs/Hunt_Salisbury_26B.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Hunt & Salisbury 32B",
+   "library": "USGS Minerals",
+   "file": "usgs/Hunt_Salisbury_32B.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kangerdluarssuk, Narssaq (near), Greenland",
+   "library": "USGS Minerals",
+   "file": "usgs/Kangerdluarssuk_Narssaq_near_Greenland.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador_2.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador_3.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador_4.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador_5.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador_6.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Kiglapait intrusion, Labrador",
+   "library": "USGS Minerals",
+   "file": "usgs/Kiglapait_intrusion_Labrador_7.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Minas Geras, Brazil",
+   "library": "USGS Minerals",
+   "file": "usgs/Minas_Geras_Brazil.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Narsarsuk, Greenland",
+   "library": "USGS Minerals",
+   "file": "usgs/Narsarsuk_Greenland.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Quartz",
+   "library": "USGS Minerals",
+   "file": "usgs/Quartz.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Rimpfischwange, Zermatt, Valais, Switzerland",
+   "library": "USGS Minerals",
+   "file": "usgs/Rimpfischwange_Zermatt_Valais_Switzerland.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Rutherford #2 mine, Amelia, Amelia Co., VA",
+   "library": "USGS Minerals",
+   "file": "usgs/Rutherford_2_mine_Amelia_Amelia_Co._VA.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Rutherford, VA",
+   "library": "USGS Minerals",
+   "file": "usgs/Rutherford_VA.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "South Point, Hawaii",
+   "library": "USGS Minerals",
+   "file": "usgs/South_Point_Hawaii.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "St. Theresa, Espirito Santo, Brazil",
+   "library": "USGS Minerals",
+   "file": "usgs/St._Theresa_Espirito_Santo_Brazil.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Synthetic",
+   "library": "USGS Minerals",
+   "file": "usgs/Synthetic.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Thetford, Ontario, Canada",
+   "library": "USGS Minerals",
+   "file": "usgs/Thetford_Ontario_Canada.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Tremolite",
+   "library": "USGS Minerals",
+   "file": "usgs/Tremolite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Twin Sisters Peak, Washington",
+   "library": "USGS Minerals",
+   "file": "usgs/Twin_Sisters_Peak_Washington.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Vermiculite",
+   "library": "USGS Minerals",
+   "file": "usgs/Vermiculite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  },
+  {
+   "name": "Wollastonite",
+   "library": "USGS Minerals",
+   "file": "usgs/Wollastonite.jdx",
+   "x0": 455.1,
+   "x1": 3995.9,
+   "n": 460,
+   "y_unit": "Absorbance"
+  }
+ ]
+}
